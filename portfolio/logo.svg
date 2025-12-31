@@ -1,0 +1,67 @@
+<svg width="900" height="600" viewBox="0 0 900 600"
+     xmlns="http://www.w3.org/2000/svg">
+
+  <!-- Background -->
+  <rect width="100%" height="100%" fill="#000000"/>
+
+  <!-- Gradient Definitions -->
+  <defs>
+    <linearGradient id="blueGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2FC7E8"/>
+      <stop offset="100%" stop-color="#1C3B6E"/>
+    </linearGradient>
+
+    <linearGradient id="darkBlueGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#243A5E"/>
+      <stop offset="100%" stop-color="#0E1B2E"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Letter A -->
+  <path d="M180 360 L260 120 L340 360 L300 360 L260 260 L220 360 Z"
+        fill="url(#blueGrad)"/>
+
+  <!-- Letter N -->
+  <path d="M420 360 L420 120 L470 120 L560 300 L560 120 L610 120 L610 360 L560 360 L470 180 L470 360 Z"
+        fill="url(#darkBlueGrad)"/>
+
+  <!-- Curved swoosh -->
+  <path d="M270 310 C360 210 450 190 560 150"
+        fill="none"
+        stroke="url(#blueGrad)"
+        stroke-width="14"
+        stroke-linecap="round"/>
+
+  <path d="M285 330 C380 235 470 220 580 180"
+        fill="none"
+        stroke="url(#darkBlueGrad)"
+        stroke-width="10"
+        stroke-linecap="round"/>
+
+  <!-- Star -->
+  <polygon points="565,130 572,146 589,148 576,159 580,176
+                   565,167 550,176 554,159 541,148 558,146"
+           fill="#2FC7E8"/>
+
+  <!-- TECHNOLOGY text -->
+  <text x="450" y="430"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="42"
+        letter-spacing="4"
+        fill="#2A3F5F"
+        text-anchor="middle"
+        font-weight="600">
+    TECHNOLOGY
+  </text>
+
+  <!-- Tagline -->
+  <text x="450" y="485"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="28"
+        fill="#2FC7E8"
+        text-anchor="middle"
+        font-weight="600">
+    ◀ THE SOFTWARE DEVELOPERS ▶
+  </text>
+
+</svg>
